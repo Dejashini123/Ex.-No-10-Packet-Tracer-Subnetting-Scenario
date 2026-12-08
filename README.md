@@ -114,11 +114,18 @@ ________________________________________<br>
 •	Save: copy running-config startup-config<br>
 ________________________________________<br>
 # Output (Attach Screenshots)
-•	show ip interface brief on R1 and R2<br>
+•	show ip interface brief on R1 and S3<br>
 <img width="1918" height="1140" alt="image" src="https://github.com/user-attachments/assets/4edc2f89-01cd-4079-b092-467cb1ab6178" />
+<img width="1918" height="1135" alt="image" src="https://github.com/user-attachments/assets/a4bdf3b1-bc89-482a-89c1-457469a73c69" />
+
 
 •	Successful pings PC ↔ PC<br>
- <img width="1918" height="1143" alt="image" src="https://github.com/user-attachments/assets/3d63aa55-0bca-423c-bc8d-5935e9fa778b" />
+<img width="1917" height="1137" alt="image" src="https://github.com/user-attachments/assets/c37fb923-6d51-4cb5-9d57-99321d903ede" />
+<img width="1918" height="1138" alt="image" src="https://github.com/user-attachments/assets/70e1e534-b903-4fef-b2fd-6c62c4510e81" />
+
+
+<img width="1918" height="1141" alt="image" src="https://github.com/user-attachments/assets/86a7a4a5-2820-433c-b728-faf4eac2386a" />
+
 
 ________________________________________<br>
 # Result
